@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+}
+
+#home img {
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+/* About */
+#about {
+    background: #f4f4f4;
+}
+
+/* Projects */
+#projects {
+    background: #ddd;
+}
+
+/* Contact */
+#contact {
+    background: #333;
+    color: white;
+}
+
+/* Cards */
+.card {
+    background: white;
+    margin: 15px auto;
+    padding: 15px;
+    max-width: 400px;
+    border-radius: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <h1>Hello, I'm Blessy Sahithi</h1>
+    <h3>Web Developer</h3>
+    <img src="https://picsum.photos/300/200" alt="Random Image">
+    <p>I am a passionate web developer skilled in HTML, CSS, JavaScript, and building interactive websites.</p>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h1>About Me</h1>
+    <p>I am a dedicated web developer with a strong interest in creating user-friendly and responsive websites.</p>
+    
+    <h3>Education</h3>
+    <p>B.Tech in Computer Science</p>
+    
+    <h3>Skills</h3>
+    <p>HTML, CSS, JavaScript, React</p>
+    
+    <h3>Experience</h3>
+    <p>Intern at ProDigy Infotech - Worked on web development projects.</p>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h1>My Projects</h1>
+
+    <div class="card">
+        <h3>Stopwatch App</h3>
+        <p>A web-based stopwatch with lap functionality.</p>
+    </div>
+
+    <div class="card">
+        <h3>Tic Tac Toe Game</h3>
+        <p>An interactive game with win detection.</p>
+    </div>
+
+    <div class="card">
+        <h3>Navigation Menu</h3>
+        <p>A responsive navigation bar with scroll effects.</p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h1>Contact Me</h1>
+    <p>Email: blessysahithi18@gmail.com</p>
+    <p>Phone: 7989955372</p>
+</section>
+
+</body>
+</html>

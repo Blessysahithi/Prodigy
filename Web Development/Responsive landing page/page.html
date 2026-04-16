@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Section Based Navbar</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    transition: 0.4s;
+    z-index: 1000;
+}
+
+#navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+#navbar ul li {
+    margin: 0 20px;
+}
+
+#navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+/* Hover */
+#navbar ul li a:hover {
+    background: white;
+    color: black;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: white;
+}
+
+/* Different colors for each section */
+#home { background: #3498db; }      /* Blue */
+#about { background: #e74c3c; }     /* Red */
+#services { background: #2ecc71; }  /* Green */
+#contact { background: #9b59b6; }   /* Purple */
+
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav id="navbar">
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Sections -->
+<section id="home">Home Section</section>
+<section id="about">About Section</section>
+<section id="services">Services Section</section>
+<section id="contact">Contact Section</section>
+
+<script>
+const sections = document.querySelectorAll("section");
+const navbar = document.getElementById("navbar");
+
+window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 60;
+        const sectionHeight = section.clientHeight;
+
+        if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    // Change navbar color based on section
+    switch(current) {
+        case "home":
+            navbar.style.backgroundColor = "#3498db";
+            break;
+        case "about":
+            navbar.style.backgroundColor = "#e74c3c";
+            break;
+        case "services":
+            navbar.style.backgroundColor = "#2ecc71";
+            break;
+        case "contact":
+            navbar.style.backgroundColor = "#9b59b6";
+            break;
+        default:
+            navbar.style.backgroundColor = "black";
+    }
+});
+</script>
+
+</body>
+</html>
